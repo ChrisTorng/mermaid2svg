@@ -2,7 +2,7 @@
 
 A pure frontend, vanilla JavaScript web app that extracts Mermaid diagrams from Markdown and lets you download each diagram as SVG.
 
-Online version: <https://christorng.github.io/mermaid2svg/>
+Online version: <https://christorng.idv.tw/mermaid2svg/>
 
 ## Features
 
@@ -17,7 +17,7 @@ Online version: <https://christorng.github.io/mermaid2svg/>
 
 ## Usage
 
-1. Open <https://christorng.github.io/mermaid2svg/>.
+1. Open <https://christorng.idv.tw/mermaid2svg/>.
 2. Upload a Markdown file or paste Markdown content.
 3. Use **Download SVG** on each rendered diagram.
 4. Use **Download SVG ZIP** to export every successfully rendered diagram at once.
@@ -49,7 +49,7 @@ Then open <http://localhost:8000/>.
 
 This repository is intended to be deployed with GitHub Pages at:
 
-<https://christorng.github.io/mermaid2svg/>
+<https://christorng.idv.tw/mermaid2svg/>
 
 Because the app is static, GitHub Pages can serve the repository root directly.
 
