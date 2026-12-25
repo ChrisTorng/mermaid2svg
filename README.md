@@ -1,5 +1,7 @@
 # Mermaid SVG Exporter
 
+![Project preview](docs/project-preview.webp)
+
 A pure frontend, vanilla JavaScript web app that extracts Mermaid diagrams from Markdown and lets you download each diagram as SVG.
 
 Online version: <https://christorng.idv.tw/mermaid2svg/>
